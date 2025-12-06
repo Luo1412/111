@@ -1,0 +1,4 @@
+repository "111@tj_wechat_os_qy01ppwtpycyvyk_ndnoddedi@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
